@@ -1,8 +1,8 @@
 # Hi I'm Everly Do
 
-M.S. Informatics · Human-Centered Computing @ **[Penn State](http://psu.edu/)**  
+M.S. Informatics · Human-Centered Computing @ [Penn State](http://psu.edu/)  
 B.A. Media Communication & B.S. Software Engineering
-
+<br>
 <br>
 
 ### What I Think About &nbsp;💭
@@ -13,6 +13,6 @@ B.A. Media Communication & B.S. Software Engineering
 <br>
 
 _Currently somewhere between my curiosity and a research design_  
-_Always up for research convos, collabs, or a matcha latte 🍵 [LinkedIn](https://www.linkedin.com/in/everlydo/)_
+_Always up for research convos, collabs, or a matcha latte! °🍵⋆.\*:･ [LinkedIn](https://www.linkedin.com/in/everlydo/)_
 
 <br>
