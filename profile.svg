@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="583"
+     viewBox="0 0 680 583" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I'm Everly.</title>
+  <desc id="desc">Haeseon Everly Do's research questions, interests, and background.</desc>
+
+  <style>
+    text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      fill: #242424;
+    }
+    .title { font-size: 28px; font-weight: 700; }
+    .body, .question, .muted { font-size: 14px; }
+    .question, .footer { font-style: italic; }
+    .muted, .footer { fill: #626262; }
+    .footer { font-size: 14px; }
+    .label, .number { font-size: 12px; font-weight: 500; }
+    .rule { stroke: #E5E5E5; }
+  </style>
+
+  <rect width="680" height="583" fill="#FFFFFF"/>
+
+  <g text-anchor="middle">
+    <text x="340" y="38" class="title">Hi, I'm Everly.</text>
+    <text x="340" y="62" class="muted">Haeseon Everly Do</text>
+    <text x="340" y="84" class="body">M.S. Informatics · Human-Centered Computing</text>
+    <text x="340" y="106" class="muted">The Pennsylvania State University</text>
+  </g>
+
+  <path d="M20 128 H660" class="rule"/>
+
+  <g transform="translate(20 146)">
+    <rect width="28" height="21" rx="4" fill="#FCD0E2"/>
+    <text x="14" y="15" text-anchor="middle" class="number">01</text>
+    <text x="37" y="15" class="label">QUESTIONS I KEEP COMING BACK TO</text>
+
+    <text x="0" y="44" class="question">
+      <tspan x="0">When does collaboration with AI go beyond improving outcomes to help people articulate,</tspan>
+      <tspan x="0" dy="20">examine, and develop their own ideas?</tspan>
+    </text>
+    <text x="0" y="90" class="question">
+      <tspan x="0">How can interactions encourage users to evaluate AI responses in light of their own</tspan>
+      <tspan x="0" dy="20">intentions and assumptions?</tspan>
+    </text>
+  </g>
+
+  <g transform="translate(20 277)">
+    <rect width="640" height="161" rx="10" fill="#FFF28F"/>
+    <text x="15" y="25" class="label">02 / CURRENT CURIOSITIES</text>
+
+    <path d="M613 13 V35 M602 24 H624 M605 16 L621 32 M605 32 L621 16"
+          fill="none" stroke="#FCD0E2" stroke-width="4" stroke-linecap="round"/>
+
+    <g class="body">
+      <text x="15" y="51">↗</text><text x="39" y="51">Human–AI Interaction</text>
+      <text x="15" y="74">↗</text><text x="39" y="74">AI-Mediated Communication</text>
+      <text x="15" y="97">↗</text><text x="39" y="97">Metacognition &amp; Self-Reflection</text>
+      <text x="15" y="120">↗</text><text x="39" y="120">Human Agency &amp; Judgment</text>
+      <text x="15" y="143">↗</text><text x="39" y="143">Human–AI Relationship Formation</text>
+    </g>
+  </g>
+
+  <g transform="translate(20 458)">
+    <rect width="28" height="21" rx="4" fill="#FCD0E2"/>
+    <text x="14" y="15" text-anchor="middle" class="number">03</text>
+    <text x="37" y="15" class="label">A LITTLE MORE ABOUT ME</text>
+
+    <text x="0" y="44" class="body">
+      <tspan x="0">A background in media communication and software engineering. Now exploring how AI</tspan>
+      <tspan x="0" dy="20">can support human thinking, self-reflection, and agency.</tspan>
+    </text>
+  </g>
+
+  <path d="M20 545 H660" class="rule"/>
+  <text x="340" y="571" class="footer" text-anchor="middle">Always up for research convos, collabs, or a matcha latte! °🍵⋆.*:･</text>
+</svg>
